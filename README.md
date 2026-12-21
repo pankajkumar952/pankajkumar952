@@ -311,6 +311,37 @@
 
 </details>
 
+
+<details>
+<summary><b>📰 News Gram — India Live Update 24/7</b></summary>
+
+<br>
+
+- Developed a full-screen, responsive micro-news platform delivering concise news updates across India and around the world.
+- Built an interactive news experience with vertical card snapping, separate Indian and global news feeds, and filters covering all 28 states and 8 union territories.
+- Designed a modern, mobile-friendly interface to make discovering and reading news simple, engaging, and accessible.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| Next.js, React, TypeScript, Web Technologies | News Platform | Responsive UI & Live News Updates | Secure Web Application | Simplified access to Indian & global news | [GitHub](https://github.com/pankajkumar952/News_Gram) | [Live Demo](https://news-gram.onrender.com/) |
+
+</details>
+
+<details>
+<summary><b>🗺️ Delhi NCR Startup Map — Interactive Company & Startup Directory</b></summary>
+
+<br>
+
+- Developed an interactive map and directory showcasing companies and startups across Delhi NCR and North India.
+- Integrated geographical visualization to help users explore companies across Delhi, Haryana, Punjab, Uttar Pradesh, Rajasthan, Himachal Pradesh, Uttarakhand, Chandigarh, and Jammu & Kashmir.
+- Organized company information with official website links and available sources to simplify company discovery and research.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| React, JavaScript, Maps, Geolocation, Web Technologies | Interactive Company Directory | Interactive Map & Responsive UI | Secure Web Application | Simplified company discovery and regional startup research | [GitHub](https://github.com/pankajkumar952/Delhi_NCR_Startup_Map) | [Live Demo](https://delhi-ncr-startup-map-phi.vercel.app/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
