@@ -342,7 +342,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>💼 North Job Portal — Online Job Search & Recruitment Platform</b></summary>
 
 <br>
@@ -356,6 +356,7 @@
 | Web Technologies, JavaScript | Job Portal Platform | Responsive UI | Secure Web Experience | Simplified job discovery & career exploration | [GitHub](https://github.com/pankajkumar952/North_Job_Portal) | [Live Demo](https://north-job-portal.onrender.com/) |
 
 </details>
+
 ---
 
 ## 💼 Experience
