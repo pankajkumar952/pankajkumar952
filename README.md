@@ -313,7 +313,7 @@
 
 
 <details>
-<summary><b>📰 News Gram — India Live Update 24/7</b></summary>
+<summary><b>📰 Newsgram — India Live Update 24/7</b></summary>
 
 <br>
 
