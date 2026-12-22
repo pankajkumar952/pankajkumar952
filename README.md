@@ -342,6 +342,20 @@
 
 </details>
 
+<details open>
+<summary><b>💼 North Job Portal — Online Job Search & Recruitment Platform</b></summary>
+
+<br>
+
+- Developed a modern job portal platform to connect job seekers with employment opportunities.
+- Built an interactive platform that helps users explore job opportunities and access career-related information.
+- Designed a responsive and user-friendly interface to simplify job discovery and improve the overall job-search experience.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| Web Technologies, JavaScript | Job Portal Platform | Responsive UI | Secure Web Experience | Simplified job discovery & career exploration | [GitHub](https://github.com/pankajkumar952/North_Job_Portal) | [Live Demo](https://north-job-portal.onrender.com/) |
+
+</details>
 ---
 
 ## 💼 Experience
