@@ -357,6 +357,21 @@
 
 </details>
 
+<details>
+<summary><b>🌙 SleepWell — Smart Sleep & Wellness Platform</b></summary>
+
+<br>
+
+- Developed a modern sleep and wellness platform focused on helping users understand and improve their sleep habits.
+- Designed an interactive and user-friendly interface to provide a smooth sleep wellness experience.
+- Built a responsive web application focused on accessibility, usability, and better sleep management.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| Web Technologies, JavaScript | Sleep & Wellness Platform | Responsive UI | Secure Web Experience | Promoting better sleep awareness & wellness | [GitHub](https://github.com/pankajkumar952/Sleepwell) | [Live Demo](https://sleepwell-flax.vercel.app/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
