@@ -372,6 +372,21 @@
 
 </details>
 
+<details>
+<summary><b>🚀 TechSetu — Technology & Digital Solutions Platform</b></summary>
+
+<br>
+
+- Developed a modern technology platform designed to provide users with an accessible and engaging digital experience.
+- Built an interactive and user-friendly interface with a focus on smooth navigation and responsive design.
+- Designed a responsive web application to improve usability and deliver a seamless experience across devices.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| Web Technologies, JavaScript | Technology Platform | Responsive UI | Secure Web Experience | Improved digital accessibility & user engagement | [GitHub](https://github.com/pankajkumar952/TechSetu) | [Live Demo](https://techsetu-lemon.vercel.app/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
