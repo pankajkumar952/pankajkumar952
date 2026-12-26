@@ -387,6 +387,21 @@
 
 </details>
 
+<details>
+<summary><b>🎯 InterviewNest — AI-Powered Interview Preparation Platform</b></summary>
+
+<br>
+
+- Developed an interview preparation platform designed to help candidates practice and improve their technical and professional interview skills.
+- Built an interactive and user-friendly interface to support structured interview preparation and skill development.
+- Designed a responsive web application focused on improving interview readiness and providing a seamless learning experience.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| Web Technologies, JavaScript | Interview Preparation Platform | Responsive UI | Secure Web Experience | Improved interview readiness & career preparation | [GitHub](https://github.com/pankajkumar952/InterviewNest) | [Live Demo](https://interviewnest-9r31.onrender.com/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
