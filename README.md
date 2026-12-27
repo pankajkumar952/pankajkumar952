@@ -402,6 +402,22 @@
 
 </details>
 
+<details>
+<summary><b>🏠 PGLife — Full Stack PG Rental Platform</b></summary>
+
+<br>
+
+- Developed a full-stack PG rental platform that helps users discover and explore Paying Guest accommodations across different cities.
+- Built an interactive and responsive interface featuring property listings, detailed property information, user authentication, and personalized dashboards.
+- Implemented Spring Boot REST APIs with JWT authentication, H2 database integration, and Razorpay Test Mode payment gateway.
+- Integrated real-time booking confirmation notifications using Server-Sent Events (SSE) to enhance the user experience.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| React.js, Vite, Java, Spring Boot, H2, Razorpay | PG Rental Platform | Responsive UI | JWT Authentication | Simplified PG discovery & rental experience | [GitHub](https://github.com/pankajkumar952/YOUR_REPOSITORY_NAME) | [Live Demo](https://pg-life-ten-tau.vercel.app/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
