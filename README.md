@@ -418,6 +418,22 @@
 
 </details>
 
+<details>
+<summary><b>🩺 Sehat Saathi — AI-Powered Health Information Platform</b></summary>
+
+<br>
+
+- Developed a responsive health-information platform designed to support general health-related conversations and personal information management.
+- Built an interactive interface featuring AI-powered conversations, local chat history, personal notes, schedule management, and summaries.
+- Integrated FastAPI backend with SQLite database and optional Google Gemini API for AI-generated streaming responses.
+- Implemented browser-based speech input, text-to-speech output, local camera preview, and browser local-storage fallback for connection recovery.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| Python, FastAPI, JavaScript, SQLite, Google Gemini | AI-Ready Health Information Platform | Responsive UI & Streaming Responses | Local Data Storage & API Key Protection | Simplified Access to General Health Information | [GitHub](https://github.com/pankajkumar952/Sehat_Saathi)) | [Live Demo](https://sehat-saathi-hm5s.onrender.com/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
