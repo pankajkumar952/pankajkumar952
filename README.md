@@ -430,7 +430,7 @@
 
 | Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
 |-------|-------|-------------|----------|--------|------------|-----------|
-| Python, FastAPI, JavaScript, SQLite, Google Gemini | AI-Ready Health Information Platform | Responsive UI & Streaming Responses | Local Data Storage & API Key Protection | Simplified Access to General Health Information | [GitHub](https://github.com/pankajkumar952/Sehat_Saathi)) | [Live Demo](https://sehat-saathi-hm5s.onrender.com/) |
+| Python, FastAPI, JavaScript, SQLite, Google Gemini | AI-Ready Health Information Platform | Responsive UI & Streaming Responses | Local Data Storage & API Key Protection | Simplified Access to General Health Information | [GitHub](https://github.com/pankajkumar952/Sehat_Saathi) | [Live Demo](https://sehat-saathi-hm5s.onrender.com/) |
 
 </details>
 
