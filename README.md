@@ -434,6 +434,21 @@
 
 </details>
 
+<details>
+<summary><b>🤖 Dr. Doom AI — AI-Powered Intelligent Assistant</b></summary>
+
+<br>
+
+- Developed an AI-powered intelligent assistant designed to provide interactive conversations and AI-driven responses.
+- Built a responsive and user-friendly interface to deliver a seamless AI interaction experience.
+- Integrated AI capabilities to assist users with queries, information retrieval, and intelligent problem-solving.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| AI, Web Technologies, JavaScript | AI Assistant Platform | Responsive UI | Secure Web Experience | Enhanced AI-powered interaction & productivity | [GitHub](https://github.com/pankajkumar952/Dr_Doom) | [Live Demo](https://dr-doom.onrender.com/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
