@@ -449,6 +449,21 @@
 
 </details>
 
+<details>
+<summary><b>⚡ NetPulse AI — Intelligent Website, API & Network Monitoring</b></summary>
+
+<br>
+
+- Developed an intelligent monitoring platform to monitor websites, APIs, and TCP endpoints.
+- Implemented rolling Z-score anomaly detection and Groq-powered root-cause analysis with rule-based fallback.
+- Built automated recovery using webhook integration, cooldown protection, and an interactive monitoring dashboard.
+
+| Stack | Scale | Performance | Security | Impact | Repository | Live Demo |
+|-------|-------|-------------|----------|--------|------------|-----------|
+| Python, FastAPI, Groq AI, Supabase, JavaScript, Docker | Website, API & Network Monitoring | Z-Score Anomaly Detection & AI Analysis | Authentication, Rate Limiting & DNS Validation | Intelligent Monitoring, Incident Analysis & Automated Recovery | [GitHub](https://github.com/pankajkumar952/NetPulse) | [Live Demo](https://netpulse-ai-api.onrender.com/) |
+
+</details>
+
 ---
 
 ## 💼 Experience
